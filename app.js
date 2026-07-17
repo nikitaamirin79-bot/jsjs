@@ -1,12 +1,16 @@
-const balance = 1500;
-const bonusBalance = 90;
-const isBanned = true;
-const isExist = true;
-const isSelling = true;
+function logName(name, surname) {
+    console.log(`Моё имя ${name} ${surname}`)
+}
 
-const canBuy = (balance > 1000 || bonusBalance > 100) 
-    && (isBanned == !false) 
-    && (isExist == !false) 
-    && (isSelling == !false);
+logName('антон', 'ларичев')
 
-console.log(`Могу купить: ${canBuy ? 'да' : 'нет'}`); 
+function countDepositSum(depositInUSD, month, rate) {
+    const sum = depositInUSD * (1 + rate / 12) ** month;
+    return sum;
+}
+
+const example1 = countDepositSum(1000, 24, 0.12);
+console.log(example1)
+
+const example2 = countDepositSum(1000, 48, 0.1);
+console.log(example2)
