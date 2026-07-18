@@ -1,9 +1,11 @@
-function toPower(num, power) {
-    const res = num **power;
-    return res;
+const objectA = {
+    a: 10,
+    b:true
 };
 
-console.log(toPower(2, 3));
+const copyOfA = objectA;
 
-const toPowerArrow = (two, three) => two ** three ;
-console.log(toPowerArrow(2, 3))
+objectA.a = 30
+objectA.c = 'dfg'
+
+console.log(objectA)
